@@ -1,0 +1,21 @@
+{
+  "name": "hgrportfolio",
+  "version": "1.0.0",
+  "description": "One connected project that shows the full quality engineering loop: user stories go in, Playwright tests come out, CI runs them repeatedly, and a detector reports which tests are unstable. It is built entirely in TypeScript with public demo apps.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harigovindr/hgrportfolio.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/harigovindr/hgrportfolio/issues"
+  },
+  "homepage": "https://github.com/harigovindr/hgrportfolio#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
